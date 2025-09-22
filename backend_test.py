@@ -386,7 +386,7 @@ class KrishiConnectAPITester:
             "PUT",
             f"orders/{self.order_id}/status",
             200,
-            data={"status": "confirmed"},
+            params={"status": "confirmed"},
             token=self.farmer_token
         )
         return success
@@ -401,7 +401,7 @@ class KrishiConnectAPITester:
             "PUT",
             f"orders/{self.order_id}/status",
             403,
-            data={"status": "delivered"},
+            params={"status": "delivered"},
             token=self.buyer_token
         )
         return success
