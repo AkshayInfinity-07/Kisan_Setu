@@ -198,8 +198,8 @@ const Register = () => {
                     <SelectValue placeholder="Select your role" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="farmer">Farmer - I want to sell produce</SelectItem>
-                    <SelectItem value="buyer">Buyer - I want to buy produce</SelectItem>
+                    <SelectItem value="farmer">🌾 Farmer - I want to sell produce</SelectItem>
+                    <SelectItem value="buyer">🛒 Buyer - I want to buy produce</SelectItem>
                   </SelectContent>
                 </Select>
                 {errors.role && <p className="text-xs text-red-500">{errors.role}</p>}
